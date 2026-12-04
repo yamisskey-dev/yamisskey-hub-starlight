@@ -9,6 +9,11 @@ interface Props {
 }
 
 const { icon, title, href, description } = Astro.props;
+// アイコンは data URI として HTML に埋め込む。別 URL で配信すると CDN の長期キャッシュ
+// （404 も含む）で古い・壊れた画像が残り続けるため。
+const icons = import.meta.glob<string>('../assets/icons/*', { query: '?inline', import: 'default', eager: true });
+const iconSrc = icons[`../assets/icons/${icon}`];
+if (!iconSrc) throw new Error(`ServiceCard: src/assets/icons/${icon} が見つかりません`);
 // スキーム付き（https:, minecraft: など）は外部リンク扱い
 const external = /^[a-z][a-z0-9+.-]*:/i.test(href);
 ---
@@ -20,7 +25,7 @@ const external = /^[a-z][a-z0-9+.-]*:/i.test(href);
 	rel={external ? 'noopener' : undefined}
 >
 	<span class="head">
-		<img class="icon" src={icon} alt="" width="24" height="24" loading="lazy" />
+		<img class="icon" src={iconSrc} alt="" width="24" height="24" loading="lazy" />
 		<span class="title">{title}</span>
 		<Icon name={external ? 'external' : 'right-arrow'} class="arrow" size="1.1em" />
 	</span>
