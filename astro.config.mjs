@@ -29,6 +29,28 @@ export default defineConfig({
           label: 'リファレンス',
           autogenerate: { directory: 'reference' },
         },
+        {
+          label: 'フォーク',
+          items: [
+            'fork/about',
+            {
+              label: 'ユーザー向け',
+              collapsed: true,
+              autogenerate: { directory: 'fork/for-users' },
+            },
+            {
+              label: '運営者向け',
+              collapsed: true,
+              autogenerate: { directory: 'fork/for-admin' },
+            },
+            {
+              label: '開発者向け',
+              collapsed: true,
+              autogenerate: { directory: 'fork/for-developers' },
+            },
+            'fork/releases',
+          ],
+        },
       ],
       components: {
         Header: './src/components/starlight/Header.astro',
