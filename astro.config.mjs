@@ -31,25 +31,7 @@ export default defineConfig({
         },
         {
           label: 'フォーク',
-          items: [
-            'fork/about',
-            {
-              label: 'ユーザー向け',
-              collapsed: true,
-              autogenerate: { directory: 'fork/for-users' },
-            },
-            {
-              label: '運営者向け',
-              collapsed: true,
-              autogenerate: { directory: 'fork/for-admin' },
-            },
-            {
-              label: '開発者向け',
-              collapsed: true,
-              autogenerate: { directory: 'fork/for-developers' },
-            },
-            'fork/releases',
-          ],
+          autogenerate: { directory: 'fork' },
         },
       ],
       components: {
