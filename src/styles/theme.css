@@ -29,7 +29,7 @@
   --yami-acrylic-fg: rgba(57, 30, 96, 0.9);
   --yami-hero-bg: #f3e4fb;
   --yami-landing-bg: #fff5fc;
-  --yami-line: rgba(150, 107, 255, 0.5);
+  --yami-line: rgba(219, 165, 255, 0.45);
   --yami-dots: rgba(147, 137, 255, 0.35);
   --yami-blob: #db93ff;
   --sl-color-hairline-shade: var(--sl-color-gray-6);
@@ -50,7 +50,7 @@
   --yami-acrylic-fg: rgba(194, 203, 224, 0.95);
   --yami-hero-bg: #170f2a;
   --yami-landing-bg: #0c091a;
-  --yami-line: rgba(163, 116, 255, 0.4);
+  --yami-line: rgba(163, 116, 255, 0.25);
   --yami-dots: rgba(163, 116, 255, 0.22);
   --yami-blob: #a374ff;
   --sl-color-hairline-shade: var(--sl-color-gray-5);
@@ -148,7 +148,6 @@ html[data-has-hero] .page > header.header {
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
   color: var(--yami-acrylic-fg);
-  border: 1px solid var(--yami-line);
   border-radius: var(--yami-radius);
 }
 
