@@ -19,12 +19,18 @@ if (image) {
 		<svg class="blob blob-1" viewBox="-100 -100 200 200">
 			<path
 				fill="currentColor"
+				fill-opacity="0.16"
+				stroke="currentColor"
+				stroke-width="0.4"
 				d="M52,-61C66,-50,76,-33,79,-15C82,3,78,22,68,37C58,52,42,63,24,70C6,77,-14,80,-31,74C-48,68,-62,53,-70,36C-78,19,-80,0,-75,-18C-70,-36,-58,-52,-43,-63C-28,-74,-9,-80,8,-78C25,-76,38,-72,52,-61Z"
 			/>
 		</svg>
 		<svg class="blob blob-2" viewBox="-100 -100 200 200">
 			<path
 				fill="currentColor"
+				fill-opacity="0.16"
+				stroke="currentColor"
+				stroke-width="0.4"
 				d="M45,-55C59,-44,71,-29,75,-12C79,5,75,24,65,39C55,54,39,65,21,71C3,77,-17,78,-34,71C-51,64,-65,49,-72,32C-79,15,-79,-4,-72,-21C-65,-38,-51,-53,-36,-63C-21,-73,-4,-78,11,-76C26,-74,31,-66,45,-55Z"
 			/>
 		</svg>
@@ -70,7 +76,10 @@ if (image) {
 <style>
 	.yami-hero {
 		position: relative;
+		border: 1px solid var(--yami-line);
 		border-radius: var(--yami-radius);
+		/* 下端はカードが重なるので、枠線ごと背景へ溶かす */
+		mask-image: linear-gradient(to bottom, #000 calc(100% - 7rem), transparent calc(100% - 1rem));
 		background-color: var(--yami-hero-bg);
 		overflow: clip;
 		padding: 2.5rem 1.5rem 8rem;
@@ -88,7 +97,7 @@ if (image) {
 		position: absolute;
 		width: 56rem;
 		height: 56rem;
-		opacity: 0.35;
+		opacity: 0.9;
 		color: var(--yami-blob);
 		animation: yami-spin linear infinite;
 	}
