@@ -38,26 +38,11 @@ const features = [
 		position: relative;
 		display: grid;
 		gap: 1rem;
-		counter-reset: yami-item;
 	}
 
 	.item {
-		position: relative;
 		padding: 2rem 1.5rem;
 		text-align: center;
-	}
-
-	/* カード左上の漢数字 */
-	.item::before {
-		counter-increment: yami-item;
-		content: counter(yami-item, cjk-ideographic);
-		position: absolute;
-		top: 0.9rem;
-		left: 1.1rem;
-		font-size: 0.85rem;
-		font-weight: 700;
-		line-height: 1;
-		color: var(--sl-color-gray-3);
 	}
 
 	.icon {
