@@ -63,7 +63,8 @@ html {
 }
 
 ::selection {
-  background-color: var(--yami-accent);
+  /* 白文字が読めるよう、テーマのアクセントより暗い紫に固定する */
+  background-color: #6e54f0;
   color: #fff;
 }
 
