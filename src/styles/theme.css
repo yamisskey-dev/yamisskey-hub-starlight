@@ -161,8 +161,6 @@ html[data-has-hero] {
 
 html[data-has-hero] body {
   --sl-content-width: 76rem;
-  /* セクション見出しの「§1」用 */
-  counter-reset: yami-section;
 }
 
 /* ------------------------------------------------------------------ */
