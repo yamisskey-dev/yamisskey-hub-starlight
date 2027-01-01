@@ -53,4 +53,8 @@ export default defineConfig({
     }),
   ],
   site: 'https://hub.yami.ski', // Set your site URL here
+  markdown: {
+    // 脚注欄の見出しと戻りリンクを日本語にする
+    remarkRehype: { footnoteLabel: '注', footnoteBackLabel: '本文に戻る' },
+  },
 });
