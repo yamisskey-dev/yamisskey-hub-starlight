@@ -8,45 +8,51 @@
 /* トークン                                                            */
 /* ------------------------------------------------------------------ */
 :root {
-  --yami-accent: #6e54f0;
-  --yami-gradient: linear-gradient(90deg, #6e54f0, #9a6cff, #c07cf5);
   --yami-radius: 16px;
-  --yami-accent-shadow: 0 8px 20px -5px rgba(110, 84, 240, 0.4);
+  --yami-accent-shadow: 0 8px 20px -5px rgba(150, 107, 255, 0.45);
   --yami-plain-shadow: 0 8px 20px -5px rgba(0, 0, 0, 0.15);
   /* Aside（note）の青をブランドの紫に寄せる */
   --sl-hue-blue: 252;
 }
 
 :root[data-theme='light'] {
-  --yami-nav-bg: rgba(255, 255, 255, 0.8);
-  --yami-chip-bg: rgba(0, 0, 0, 0.06);
-  --yami-chip-bg-hover: rgba(0, 0, 0, 0.1);
-  --yami-plain-bg: #fff;
-  --yami-card-bg: #fff;
-  --yami-card-hover-bg: #f6f4fa;
-  --yami-acrylic-bg: rgba(255, 255, 255, 0.45);
-  --yami-acrylic-fg: rgba(0, 0, 0, 0.75);
-  --yami-hero-bg: #e4e0ee;
-  --yami-landing-bg: #eeecf4;
-  --yami-dots: rgba(0, 0, 0, 0.14);
-  --yami-blob: #a48cff;
+  /* yamisskey-theme の NGO（ライト）に合わせた配色 */
+  --yami-accent: #966bff;
+  --yami-gradient: linear-gradient(90deg, #966bff, #d655d6);
+  --yami-nav-bg: rgba(251, 240, 255, 0.8);
+  --yami-chip-bg: rgba(219, 165, 255, 0.3);
+  --yami-chip-bg-hover: rgba(219, 165, 255, 0.45);
+  --yami-plain-bg: #fcf9ff;
+  --yami-card-bg: #fcf9ff;
+  --yami-card-hover-bg: #f6ecff;
+  --yami-acrylic-bg: rgba(252, 249, 255, 0.55);
+  --yami-acrylic-fg: rgba(57, 30, 96, 0.9);
+  --yami-hero-bg: #f3e4fb;
+  --yami-landing-bg: #fff5fc;
+  --yami-line: rgba(219, 165, 255, 0.45);
+  --yami-dots: rgba(147, 137, 255, 0.35);
+  --yami-blob: #db93ff;
   --sl-color-hairline-shade: var(--sl-color-gray-6);
   --sl-color-bg-sidebar: var(--sl-color-bg);
 }
 
 :root[data-theme='dark'] {
-  --yami-nav-bg: rgba(34, 30, 46, 0.8);
-  --yami-chip-bg: rgba(255, 255, 255, 0.12);
-  --yami-chip-bg-hover: rgba(255, 255, 255, 0.18);
-  --yami-plain-bg: #2a2538;
-  --yami-card-bg: #221e2e;
-  --yami-card-hover-bg: #2a2538;
-  --yami-acrylic-bg: rgba(60, 54, 80, 0.45);
-  --yami-acrylic-fg: rgba(255, 255, 255, 0.87);
-  --yami-hero-bg: #1f1b2b;
-  --yami-landing-bg: #131019;
-  --yami-dots: rgba(255, 255, 255, 0.12);
-  --yami-blob: #6e54f0;
+  /* yamisskey-theme の DXM（ダーク）に合わせた配色 */
+  --yami-accent: #a374ff;
+  --yami-gradient: linear-gradient(90deg, #b32db6, #966bff);
+  --yami-nav-bg: rgba(23, 15, 42, 0.8);
+  --yami-chip-bg: rgba(163, 116, 255, 0.2);
+  --yami-chip-bg-hover: rgba(163, 116, 255, 0.3);
+  --yami-plain-bg: #2b2050;
+  --yami-card-bg: #100b22;
+  --yami-card-hover-bg: #1b1436;
+  --yami-acrylic-bg: rgba(16, 11, 34, 0.6);
+  --yami-acrylic-fg: rgba(194, 203, 224, 0.95);
+  --yami-hero-bg: #170f2a;
+  --yami-landing-bg: #0c091a;
+  --yami-line: rgba(163, 116, 255, 0.25);
+  --yami-dots: rgba(163, 116, 255, 0.22);
+  --yami-blob: #a374ff;
   --sl-color-hairline-shade: var(--sl-color-gray-5);
   --sl-color-bg-sidebar: var(--sl-color-bg);
 }
@@ -57,7 +63,8 @@ html {
 }
 
 ::selection {
-  background-color: var(--yami-accent);
+  /* 白文字が読めるよう、テーマのアクセントより暗い紫に固定する */
+  background-color: #6e54f0;
   color: #fff;
 }
 
@@ -154,6 +161,8 @@ html[data-has-hero] {
 
 html[data-has-hero] body {
   --sl-content-width: 76rem;
+  /* セクション見出しの「§1」用 */
+  counter-reset: yami-section;
 }
 
 /* ------------------------------------------------------------------ */

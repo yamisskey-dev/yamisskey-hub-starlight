@@ -71,6 +71,8 @@ if (image) {
 	.yami-hero {
 		position: relative;
 		border-radius: var(--yami-radius);
+		/* 下端はカードが重なるので、背景へ溶かす */
+		mask-image: linear-gradient(to bottom, #000 calc(100% - 7rem), transparent calc(100% - 1rem));
 		background-color: var(--yami-hero-bg);
 		overflow: clip;
 		padding: 2.5rem 1.5rem 8rem;
